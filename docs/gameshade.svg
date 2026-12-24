@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1120" height="354" viewBox="0 0 1120 354" role="img" aria-labelledby="title desc"
+     font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">GameShade on a dual-monitor desktop</title>
+  <desc id="desc">Both monitors show apps on the desktop. When the racing game has focus on the main monitor, the portrait monitor goes black. Alt+Tab brings the desktop back.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#172137"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#b9c9df"/>
+      <stop offset="1" stop-color="#70829d"/>
+    </linearGradient>
+    <linearGradient id="stand" x2="0" y2="1">
+      <stop stop-color="#43506a"/>
+      <stop offset="1" stop-color="#98a9c3"/>
+    </linearGradient>
+    <linearGradient id="wallpaper" x2="1" y2="1">
+      <stop stop-color="#5ae1ed"/>
+      <stop offset=".54" stop-color="#4787ff"/>
+      <stop offset="1" stop-color="#4436b8"/>
+    </linearGradient>
+    <linearGradient id="sunset" x2="0" y2="1">
+      <stop stop-color="#6237bc"/>
+      <stop offset=".42" stop-color="#ed609e"/>
+      <stop offset=".81" stop-color="#ff9961"/>
+      <stop offset="1" stop-color="#ffdc89"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#ab6591"/>
+      <stop offset=".55" stop-color="#4d4073"/>
+      <stop offset="1" stop-color="#272545"/>
+    </linearGradient>
+    <clipPath id="landscape">
+      <rect width="268" height="152" rx="3"/>
+    </clipPath>
+
+    <!-- Both views use the same monitors. The portrait panel defaults to pure black. -->
+    <g id="monitors">
+      <g fill="#060a14">
+        <ellipse cx="65" cy="323" rx="61" ry="5"/>
+        <ellipse cx="287" cy="323" rx="88" ry="5"/>
+      </g>
+      <path fill="url(#stand)" d="M55 296h20v22H55zM275 258h24v60h-24z"/>
+      <path fill="#8395b1" d="M22 316h86l6 5v2H16v-2zM225 316h124l7 5v2H218v-2z"/>
+      <path stroke="#b1bfd5" stroke-width="2" d="M22 316h86m117 0h124"/>
+      <g stroke="url(#frame)" stroke-width="2.5" fill="#0a0e19">
+        <rect width="130" height="224" y="82" rx="8"/>
+        <rect width="278" height="162" x="148" y="106" rx="8"/>
+      </g>
+      <rect x="5" y="87" width="120" height="214" rx="3" fill="#000"/>
+      <path stroke="#78e3ff" stroke-width="2" stroke-linecap="round" d="M61 303h8m214-38h8"/>
+    </g>
+
+    <!-- Chat and desktop windows -->
+    <g id="chat">
+      <rect width="120" height="214" rx="3" fill="#263057"/>
+      <path fill="#394577" d="M0 0h120v28H0z"/>
+      <path d="M10 8h15v10h-8l-5 4v-4h-2z" fill="#96effe"/>
+      <g stroke-linecap="round" fill="none">
+        <path d="M35 14h39" stroke="#edf2ff" stroke-width="5"/>
+        <path d="M100 14h1m6 0h1" stroke="#c1ccec" stroke-width="3"/>
+        <path d="M39 45h28m-28 40h42m-42 51h29m-29 35h34" stroke="#dfe6ff" stroke-width="5"/>
+        <path d="M39 55h63m-63 7h44m-44 33h55m-55 49h67m-67 7h36m-36 30h58" stroke="#8596c5" stroke-width="4"/>
+      </g>
+      <circle cx="20" cy="51" r="10" fill="#65d6d7"/>
+      <circle cx="20" cy="91" r="10" fill="#ffb579"/>
+      <circle cx="20" cy="140" r="10" fill="#b59cff"/>
+      <circle cx="20" cy="176" r="10" fill="#65d6d7"/>
+      <g fill="#576996">
+        <rect x="39" y="103" width="26" height="16" rx="7"/>
+        <rect x="70" y="103" width="26" height="16" rx="7"/>
+        <rect x="8" y="192" width="104" height="15" rx="6" fill="#404e79"/>
+      </g>
+      <path fill="#ff899b" d="M52 116l-5-5c-3-4 3-7 5-3 2-4 8-1 5 3z"/>
+      <path stroke="#d2dcf6" stroke-width="2" d="M15 199.5h7m-3.5-3.5v7"/>
+    </g>
+    <g id="desktop" clip-path="url(#landscape)">
+      <rect width="268" height="152" fill="url(#wallpaper)"/>
+      <path fill="#4447d3" d="M0 143C96 71 155 176 268 26v126H0z"/>
+      <path fill="#242785" d="M60 152c70-35 135 12 208-73v73z"/>
+      <path fill="#93edff" opacity=".65" d="M0 82C109 26 128 85 268 0H0z"/>
+      <rect x="40" y="22" width="184" height="105" rx="7" fill="#17238a" opacity=".34"/>
+      <rect x="40" y="17" width="184" height="105" rx="7" fill="#f7faff"/>
+      <path d="M40 35V24q0-7 7-7h170q7 0 7 7v11z" fill="#e2eafd"/>
+      <path stroke="#8a9bc0" stroke-width="5" stroke-linecap="round" d="M51 26h.1m9 0h.1m9 0h.1"/>
+      <rect x="84" y="23" width="105" height="6" rx="3" fill="#fff"/>
+      <rect x="51" y="46" width="72" height="63" rx="3" fill="#b0e7ff"/>
+      <circle cx="103" cy="60" r="8" fill="#fff2c2"/>
+      <path d="M51 100l26-32 25 27 21-18v32H51z" fill="#6594e3"/>
+      <path d="M51 109l21-22 15 12 14-12 22 22z" fill="#3152a0"/>
+      <path d="M137 53h55" stroke="#334977" stroke-linecap="round" stroke-width="7"/>
+      <path d="M136 68h74m-74 10h67m-67 10h45" stroke="#acbcda" stroke-linecap="round" stroke-width="5"/>
+      <rect x="134" y="98" width="38" height="11" rx="5" fill="#4678e3"/>
+      <path fill="#fff" stroke="#19274b" stroke-width="2" stroke-linejoin="round"
+            d="M195 89l23 17-11 2 6 11-6 3-6-12-7 8z"/>
+      <rect y="138" width="268" height="14" fill="#132058"/>
+      <path d="M111 145h6m6 0h6m6 0h6m6 0h6" stroke="#98e3ff" stroke-width="6"/>
+    </g>
+    <!-- The landscape screen with the game in focus -->
+    <g id="race" clip-path="url(#landscape)">
+      <rect width="268" height="85" fill="url(#sunset)"/>
+      <circle cx="148" cy="57" r="29" fill="#fff1ac"/>
+      <path d="M17 26h46m-25 5h43m107-10h26m-17 18h53M90 51h34" stroke="#ffb5b0" stroke-width="2" opacity=".8"/>
+      <path d="M0 22l54 31 17-7 45 27 17-5 29 2 35-25 17 8 30-26 24 12v51H0z" fill="#905095"/>
+      <path d="M0 35l27 8 27 22 18-5 52 17h35l39-17 13 5 57-31v58H0z" fill="#543879"/>
+      <path d="M0 50l45 20 62 8h58l44-7 59-24v105H0z" fill="#251d4c"/>
+      <path d="M0 84l90-5-90 21zm268 0l-90-5 90 21z" fill="#ec6592"/>
+      <path d="M120 78h28l120 63v11H0v-11z" fill="url(#road)"/>
+      <path d="M120 78L0 128v22zm28 0l120 50v22z" fill="#ff885f"/>
+      <path d="M118 80L0 145v7h6zm32 0l118 65v7h-6z" fill="#fff0c9"/>
+      <path d="M101 94l-14 13h6l11-13zm-23 23l-32 35h16l22-35zm89-23l14 13h-6l-11-13zm23 23l32 35h-16l-22-35z" fill="#ffe5bd"/>
+      <path d="M0 105l66-15-66 23zm268 0l-66-15 66 23z" fill="#795cb4"/>
+      <ellipse cx="134" cy="136" rx="49" ry="7" fill="#140e34"/>
+      <g stroke="#191336" stroke-width="2" stroke-linejoin="round">
+        <path d="M94 118h14v19H94zm66 0h14v19h-14z" fill="#0c0925"/>
+        <path d="M91 125v-15l10-5 9-13q24-5 48 0l9 13 10 5v15l-7 8H98z" fill="#8fe9ff"/>
+        <path d="M105 105l7-11q22-3 44 0l7 11z" fill="#242042"/>
+        <path d="M91 115h86v11l-6 7H97l-6-7z" fill="#297bc5"/>
+        <path d="M94 117h80l-5 8H99z" fill="#201839"/>
+        <path d="M103 134l5-6h52l5 6z" fill="#171330"/>
+      </g>
+      <path d="M124 96l-5 7h12l5-8z" fill="#62548d"/>
+      <path d="M90 108h88" stroke="#201839" stroke-width="4" stroke-linecap="round"/>
+      <path d="M97 120h24m26 0h24" stroke="#ff3a63" stroke-width="5"/>
+      <path d="M99 120h19m32 0h19" stroke="#ffdee2" stroke-width="2"/>
+      <path d="M128 123h12" stroke="#fff9df" stroke-width="4"/>
+      <circle cx="234.5" cy="129.5" r="21" fill="#15102e" opacity=".9"/>
+      <path d="M216 137a20 20 0 1 1 37 0" fill="none" stroke="#ece6ff" stroke-width="3"/>
+      <path d="M250 116a20 20 0 0 1 3 21" fill="none" stroke="#ff5c78" stroke-width="4"/>
+      <text x="235" y="134" fill="white" text-anchor="middle" font-size="15" font-weight="bold">128</text>
+    </g>
+  </defs>
+
+  <rect width="1120" height="354" rx="22" fill="url(#background)"/>
+  <g fill="#f3f7ff" font-weight="bold" font-size="32" text-anchor="middle">
+    <text x="265" y="53">On the desktop</text>
+    <text x="855" y="53">Game in focus</text>
+  </g>
+
+  <g transform="translate(52 0)">
+    <use xlink:href="#monitors"/>
+    <use xlink:href="#chat" x="5" y="87"/>
+    <use xlink:href="#desktop" x="153" y="111"/>
+  </g>
+  <g transform="translate(642 0)">
+    <use xlink:href="#monitors"/>
+    <use xlink:href="#race" x="153" y="111"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <path stroke="#78e3ff" d="M524 164h72m-15-15 15 15-15 15"/>
+    <path stroke="#acbed7" d="M596 200h-72m15-15-15 15 15 15"/>
+  </g>
+  <text fill="#d4e1f3" x="560" y="248" text-anchor="middle" font-weight="bold" font-size="22">Alt+Tab</text>
+</svg>

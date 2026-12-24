@@ -1,5 +1,7 @@
 # GameShade
 
+![The portrait screen on the left goes from showing a chat window to solid black when the racing game on the right gains focus.](docs/gameshade.svg)
+
 GameShade covers your portrait monitor with a black window while you play on your main screen. Alt+Tab to another app and your desktop comes back. Switch back to the game and the screen goes black again.
 
 The monitor stays on, so your windows stay where you put them.
