@@ -1,0 +1,17 @@
+# Local game paths
+Games.txt
+Ignore.txt
+
+# Windows builds and shortcuts
+/dist/
+/bin/
+/obj/
+*.exe
+*.pdb
+*.lnk
+*.zip
+
+# Editor settings
+.vs/
+*.user
+*.suo
